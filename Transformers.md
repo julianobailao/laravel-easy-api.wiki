@@ -1,5 +1,5 @@
 ## Customize this!
-If, in some case, yo need to customize the response data, or implements the query of same method, you can use the transformers.
+If, in some case, you need to customize the response data, or implements the query of some method, you can use the transformers.
 
 ### Index tranformers
 
