@@ -12,8 +12,9 @@ To avoid code repetition, this trait implements the save method, the traits of m
 ### ValidationTrait
 Use this trait if you want to validate the request before save to the database.
 
-### [IndexTrait](#)
-### [ShowTrait](#)
-### [StoreTrait](#)
-### [UpdateTrait](#)
-### [DestroyTrait](#)
+## Method Traits
+* [IndexTrait](#)
+* [ShowTrait](#)
+* [StoreTrait](#)
+* [UpdateTrait](#)
+* [DestroyTrait](#)
