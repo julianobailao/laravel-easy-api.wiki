@@ -34,7 +34,7 @@ class DonkeyController extends Controller
     // the same can be made with the validation messages.
     if ($method = 'update') {
       return [
-        'foo.required' => 'Hey! This is a update, please tell me what is the foo value!'
+        'foo.required' => 'Hey! This is a update, what is the foo value!'
       ];
     }
 
