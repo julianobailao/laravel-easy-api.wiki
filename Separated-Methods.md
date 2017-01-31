@@ -11,6 +11,7 @@ To avoid code repetition, this trait implements the save method, the traits of m
 
 ### ValidationTrait
 Use this trait if you want to validate the request before save to the database.
+[Read more about validations](https://github.com/julianobailao/laravel-easy-api/wiki/Request-Data-Validation)
 
 ## Method Traits
 Are the traits about the resource controller methods. Each of this traits, represent one method from resource controller.
