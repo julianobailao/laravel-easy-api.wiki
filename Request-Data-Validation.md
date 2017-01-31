@@ -12,7 +12,7 @@ class DonkeyController extends Controller
 {
   use QueryTrait, SaveTrait, StoreTrait, UpdateTrait, ValidationTrait;
 
-  proteced function validationRules($method, $id = null)
+  protected function validationRules($method, $id = null)
   {
     // you can build validation rules diferents from store and update methods
     // to do this, make a condition in the $methos param, this will be
