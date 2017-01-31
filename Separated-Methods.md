@@ -13,8 +13,19 @@ To avoid code repetition, this trait implements the save method, the traits of m
 Use this trait if you want to validate the request before save to the database.
 
 ## Method Traits
-* [IndexTrait](#)
-* [ShowTrait](#)
-* [StoreTrait](#)
-* [UpdateTrait](#)
-* [DestroyTrait](#)
+Are the traits about the resource controller methods. Each of this traits, represent one method from resource controller.
+
+### IndexTrait
+Return a paginate of data.
+
+### ShowTrait
+Show data about one specific register.
+
+### StoreTrait
+Create a new regiser.
+
+### UpdateTrait
+Update a existing register.
+
+### DestroyTrait
+Delete a existing register.
