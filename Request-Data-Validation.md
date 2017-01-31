@@ -32,14 +32,14 @@ class DonkeyController extends Controller
   protected function validationMessages($method, $id = null)
   {
     // the same can be made with the validation messages.
-    if ($method = 'update') {
+    if ($method = 'store') {
       return [
-        'foo.required' => 'Hey! This is a update, what is the foo value!'
+        'foo.numeric' => 'Hey! This is a store, foo must be a number!'
       ];
     }
 
     return [
-      'foo.numeric' => 'Hey! Foo need be a number!'
+      'foo.required' => 'Hey! What is the foo value?'
     ];
   }
 }
