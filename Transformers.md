@@ -1,8 +1,6 @@
 ## Customize this!
 If, in some case, yo need to customize the response data, or implements the query of same method, you can use the transformers.
 
-![Transformers](https://media.giphy.com/media/s5C4U3oAw4yeQ/giphy.gif)
-
 ### Index tranformers
 
 ``` php
