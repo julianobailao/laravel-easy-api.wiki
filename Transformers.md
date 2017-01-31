@@ -132,7 +132,7 @@ class MyController extends Controller
   }
 
   // To modify the response data, you need to implement this method:
-  protected function transformStoreResponse(array $data, $method, $id)
+  protected function transformUpdateResponse(array $data, $method, $id)
   {
     // if you want the original data:
     $data = $this->saveResponse($data, $method, $id);
