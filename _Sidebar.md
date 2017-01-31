@@ -1,0 +1,5 @@
+1. [Basic usage](https://github.com/julianobailao/laravel-easy-api/wiki/Basic-Usage)
+2. [Separated methods](https://github.com/julianobailao/laravel-easy-api/wiki/Separated-Methods)
+3. [Request data validation](https://github.com/julianobailao/laravel-easy-api/wiki/Request-Data-Validation)
+4. [Using the traits](https://github.com/julianobailao/laravel-easy-api/wiki/Using-the-Traits)
+5. [Transformers](https://github.com/julianobailao/laravel-easy-api/wiki/Transformers)
