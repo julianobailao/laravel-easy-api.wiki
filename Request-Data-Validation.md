@@ -15,8 +15,8 @@ class DonkeyController extends Controller
   proteced function validationRules($method, $id = null)
   {
     // you can build validation rules diferents from store and update methods
-    // to do this, make a condition in the $methos param, this will be 'store' or 'update'
-    // according to the method.
+    // to do this, make a condition in the $methos param, this will be
+    // 'store' or 'update' according to the method.
     if ($method == 'update') {
       return [
         'foo' => 'required',
